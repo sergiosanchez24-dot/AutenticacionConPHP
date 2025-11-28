@@ -1,0 +1,176 @@
+/* Estilos generales del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+/* -------------------------------------- */
+/* Estilos para login.php (Contenedor principal) */
+/* -------------------------------------- */
+
+.login-page {
+    background-color: #f4f4f4;
+}
+
+.login-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.login-container h2 {
+    text-align: center;
+    color: #333;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.login-container input[type="text"], 
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 25px; /* Separación antes de las credenciales */
+}
+
+.login-container button:hover {
+    background-color: #0056b3;
+}
+
+.login-container .error {
+    color: red;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* NUEVOS ESTILOS PARA LAS CREDENCIALES DE PRUEBA */
+.credentials-info {
+    border-top: 1px dashed #ccc;
+    padding-top: 15px;
+    text-align: left;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.credentials-info h4 {
+    margin-top: 0;
+    color: #007bff;
+    font-size: 1em;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.credentials-info p {
+    margin: 5px 0;
+}
+/* FIN DE NUEVOS ESTILOS */
+
+/* -------------------------------------- */
+/* Estilos para bienvenida.php */
+/* -------------------------------------- */
+
+.welcome-page {
+    background-color: #e6f7ff;
+    flex-direction: column;
+}
+
+.welcome-box {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    max-width: 600px;
+}
+
+.welcome-box h1 {
+    color: #007bff;
+}
+
+.welcome-box p {
+    color: #333;
+    font-size: 1.1em;
+}
+
+.welcome-box .details {
+    margin-top: 20px;
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+.welcome-box .details strong {
+    color: #0056b3;
+}
+
+.welcome-box .logout-link {
+    display: block;
+    margin-top: 30px;
+    color: #d9534f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.welcome-box .logout-link:hover {
+    text-decoration: underline;
+}
+
+/* -------------------------------------- */
+/* Estilos para permisos.php */
+/* -------------------------------------- */
+
+.denied-page {
+    background-color: #fff0f0;
+    flex-direction: column;
+}
+
+.error-box {
+    background-color: #ffe6e6;
+    padding: 40px;
+    border-radius: 12px;
+    border: 2px solid #ff3333;
+    max-width: 400px;
+}
+
+.error-box h1 {
+    color: #ff3333;
+}
+
+.error-box p {
+    color: #555;
+    font-size: 1.1em;
+}
+
+.error-box .login-link {
+    display: block;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.error-box .login-link:hover {
+    text-decoration: underline;
+}
